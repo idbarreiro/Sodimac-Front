@@ -1,0 +1,24 @@
+.container {
+    padding: 1rem;
+}
+
+/* Responsive movil */
+@media (max-width: 576px) {
+    table {
+        font-size: 12px;
+    }
+}
+
+/* Responsive tablet*/
+@media (min-width: 577px) and (max-width: 992px) {
+    table {
+        font-size: 14px;
+    }
+}
+
+/* Responsive desktop */
+@media (min-width: 993px) {
+    table {
+        font-size: 16px;
+    }
+}
