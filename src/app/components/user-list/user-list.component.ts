@@ -4,12 +4,16 @@ import { User } from '../../models/user.model';
 import { UserService } from '../../services/user.service';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { TableModule } from 'primeng/table';
+import { InputTextModule } from 'primeng/inputtext';
 
 @Component({
   selector: 'app-user-list',
   imports: [
     CommonModule,
-    FormsModule
+    FormsModule,
+    TableModule,
+    InputTextModule
   ],
   templateUrl: './user-list.component.html',
   styleUrl: './user-list.component.css'

@@ -2,6 +2,11 @@
     padding: 1rem;
 }
 
+table.table-bordered td,
+table.table-bordered th {
+  border: 1px solid #dee2e6;
+}
+
 /* Responsive movil */
 @media (max-width: 576px) {
     table {
